@@ -1,0 +1,23 @@
+{
+    "Profile": "Профиль",
+    "Profile Information": "Профиль ақпараты",
+    "Update your account's profile information and email address.": "Аккаунтыңыздың профиль ақпаратын және электрондық пошта мекенжайын жаңартыңыз.",
+    "Name": "Аты",
+    "Email": "Email",
+    "Your email address is unverified.": "Электрондық пошта мекенжайыңыз расталмаған.",
+    "Click here to re-send the verification email.": "Растау хатын қайта жіберу үшін осы жерді басыңыз.",
+    "A new verification link has been sent to your email address.": "Электрондық пошта мекенжайыңызға жаңа растау сілтемесі жіберілді.",
+    "Save": "Сақтау",
+    "Saved.": "Сақталды.",
+    "Update Password": "Құпиясөзді жаңарту",
+    "Ensure your account is using a long, random password to stay secure.": "Қауіпсіздік үшін аккаунтыңыз ұзын әрі кездейсоқ құпиясөз қолданатынына көз жеткізіңіз.",
+    "Current Password": "Ағымдағы құпиясөз",
+    "New Password": "Жаңа құпиясөз",
+    "Confirm Password": "Құпиясөзді растаңыз",
+    "Delete Account": "Аккаунтты жою",
+    "Once your account is deleted, all of its resources and data will be permanently deleted. Before deleting your account, please download any data or information that you wish to retain.": "Аккаунтыңыз жойылғаннан кейін, оған қатысты барлық ресурстар мен деректер біржола өшіріледі. Аккаунтты жоймас бұрын, сақтағыңыз келетін деректер мен ақпаратты жүктеп алыңыз.",
+    "Are you sure you want to delete your account?": "Аккаунтыңызды жойғыңыз келетініне сенімдісіз бе?",
+    "Once your account is deleted, all of its resources and data will be permanently deleted. Please enter your password to confirm you would like to permanently delete your account.": "Аккаунтыңыз жойылғаннан кейін, оған қатысты барлық ресурстар мен деректер біржола өшіріледі. Аккаунтты біржола жоюды растау үшін құпиясөзіңізді енгізіңіз.",
+    "Password": "Құпиясөз",
+    "Cancel": "Бас тарту"
+}

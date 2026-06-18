@@ -1,0 +1,23 @@
+{
+    "Profile": "Профиль",
+    "Profile Information": "Информация профиля",
+    "Update your account's profile information and email address.": "Обновите информацию профиля вашего аккаунта и адрес электронной почты.",
+    "Name": "Имя",
+    "Email": "Email",
+    "Your email address is unverified.": "Ваш адрес электронной почты не подтвержден.",
+    "Click here to re-send the verification email.": "Нажмите здесь, чтобы повторно отправить письмо для подтверждения.",
+    "A new verification link has been sent to your email address.": "На ваш адрес электронной почты была отправлена новая ссылка для подтверждения.",
+    "Save": "Сохранить",
+    "Saved.": "Сохранено.",
+    "Update Password": "Обновить пароль",
+    "Ensure your account is using a long, random password to stay secure.": "Убедитесь, что ваш аккаунт использует длинный и случайный пароль для безопасности.",
+    "Current Password": "Текущий пароль",
+    "New Password": "Новый пароль",
+    "Confirm Password": "Подтвердите пароль",
+    "Delete Account": "Удалить аккаунт",
+    "Once your account is deleted, all of its resources and data will be permanently deleted. Before deleting your account, please download any data or information that you wish to retain.": "После удаления аккаунта все связанные с ним ресурсы и данные будут безвозвратно удалены. Перед удалением аккаунта сохраните все данные и информацию, которые хотите оставить.",
+    "Are you sure you want to delete your account?": "Вы уверены, что хотите удалить свой аккаунт?",
+    "Once your account is deleted, all of its resources and data will be permanently deleted. Please enter your password to confirm you would like to permanently delete your account.": "После удаления аккаунта все связанные с ним ресурсы и данные будут безвозвратно удалены. Введите пароль, чтобы подтвердить окончательное удаление аккаунта.",
+    "Password": "Пароль",
+    "Cancel": "Отмена"
+}
